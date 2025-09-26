@@ -161,6 +161,8 @@ func solidityTypeToGo(s string) (string, error) {
 		return "common.Address", nil
 	case "bytes":
 		return "[]byte", nil
+	case "bytes32":
+		return "[32]byte", nil
 	}
 	return "", fmt.Errorf("we don't support Solidity type %s", s)
 }
